@@ -26,6 +26,18 @@
       } catch (error) {
         reportTrackingError('reporting Analytics contact event', error);
       }
+
+      if (method === 'whatsapp' || method === 'phone') {
+        try {
+          window.gtag('event', 'conversion', {
+            send_to: 'AW-18428427408/E-EHCPvM8ccdEJD5rdNE',
+            value: 10,
+            currency: 'EUR'
+          });
+        } catch (error) {
+          reportTrackingError('reporting Google Ads contact conversion', error);
+        }
+      }
     } else {
       reportTrackingError('reporting Analytics contact event', new Error('Google tag is unavailable'));
     }
