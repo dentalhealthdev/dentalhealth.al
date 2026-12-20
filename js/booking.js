@@ -90,12 +90,14 @@
   var modalTimeout = null;
 
   function getLang() {
+    var lang;
     try {
-      return (document.documentElement.lang || localStorage.getItem('dental_lang') || 'en').substring(0, 2);
+      lang = (document.documentElement.lang || localStorage.getItem('dental_lang') || 'en').substring(0, 2);
     } catch (error) {
       reportTrackingError('reading language preference', error);
-      return (document.documentElement.lang || 'en').substring(0, 2);
+      lang = (document.documentElement.lang || 'en').substring(0, 2);
     }
+    return lang === 'sq' ? 'al' : lang;
   }
 
   function showToast(message, type) {
