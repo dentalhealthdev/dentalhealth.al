@@ -369,11 +369,12 @@
       var phoneLanguage = getLang();
       phoneIti = window.intlTelInput(phoneInput, {
         separateDialCode: true,
+        useFullscreenPopup: false,
         initialCountry: getInitialCountry(phoneLanguage),
         i18n: getPhoneCountryTexts(phoneLanguage),
         formatAsYouType: false,
         validationNumberType: null,
-        preferredCountries: ['al', 'it', 'ch', 'de', 'gb', 'us', 'fr', 'es']
+        countryOrder: ['al', 'it', 'ch', 'de', 'gb', 'us', 'fr', 'es', 'ie', 'cz', 'at', 'gr', 'mt', 'pl', 'ae', 'nl', 'be', 'xk', 'sk', 'ca', 'il']
       });
 
       function normalizePhone() {
