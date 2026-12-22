@@ -218,7 +218,7 @@
     return prefix + '<br>' + links;
   }
 
-  function gtagReportConversion(bookingId) {
+  function gtagReportConversion(bookingId, userData) {
     if (!Number.isSafeInteger(bookingId) || bookingId <= 0) {
       reportTrackingError('reporting Google Ads conversion', new Error('Booking ID is invalid'));
       return;
@@ -229,6 +229,14 @@
     }
 
     try {
+      if (userData && userData.adConsent) {
+        var enhancedUserData = {};
+        if (userData.email) enhancedUserData.email = userData.email;
+        if (userData.phone) enhancedUserData.phone_number = userData.phone;
+        if (enhancedUserData.email || enhancedUserData.phone_number) {
+          window.gtag('set', 'user_data', enhancedUserData);
+        }
+      }
       window.gtag('event', 'conversion', {
         send_to: 'AW-18428427408/sIm3CIOZ5e0cEJD5rdNE',
         value: 1.0,
@@ -444,12 +452,18 @@
         formData.append('googleClickIdType', googleClick.type);
         formData.append('googleClickCapturedAt', String(googleClick.capturedAt));
       }
-      formData.append('consent', getAdConsent() ? 'true' : 'false');
+      var submittedEmail = emailField.value.trim().toLowerCase();
+      var adConsent = getAdConsent();
+      formData.append('consent', adConsent ? 'true' : 'false');
 
       function completeBooking(payload) {
         var bookingId = payload && payload.id;
         if (Number.isSafeInteger(bookingId) && bookingId > 0) {
-          gtagReportConversion(bookingId);
+          gtagReportConversion(bookingId, {
+            email: submittedEmail,
+            phone: fullPhone,
+            adConsent: adConsent
+          });
         } else {
           reportTrackingError('reporting Google Ads conversion', new Error('Booking response did not contain a valid ID'));
         }
