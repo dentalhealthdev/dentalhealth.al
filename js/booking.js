@@ -43,7 +43,7 @@
       sending: 'Sending...',
       remove_file: 'Remove',
       success_title: 'Thank You!',
-      success_body: 'We\'ve received your appointment request. We\'ll reply in English shortly to arrange your visit.'
+      success_body: 'We\'ve received your appointment request. We\'ll reply within 24 hours to arrange your visit.'
     },
     al: {
       error_title: 'Diçka shkoi keq',
@@ -53,7 +53,7 @@
       sending: 'Duke dërguar...',
       remove_file: 'Hiq',
       success_title: 'Faleminderit!',
-      success_body: 'Kemi marrë kërkesën tuaj për takim. Do t\'ju përgjigjemi së shpejti në anglisht për të caktuar vizitën tuaj.'
+      success_body: 'Kemi marrë kërkesën tuaj për takim. Do t\'ju përgjigjemi brenda 24 orësh për të caktuar vizitën tuaj.'
     },
     it: {
       error_title: 'Qualcosa è andato storto',
@@ -63,7 +63,7 @@
       sending: 'Invio in corso...',
       remove_file: 'Rimuovi',
       success_title: 'Grazie!',
-      success_body: 'Abbiamo ricevuto la tua richiesta di appuntamento. Ti risponderemo al più presto in italiano per concordare la visita.'
+      success_body: 'Abbiamo ricevuto la tua richiesta di appuntamento. Ti risponderemo entro 24 ore per concordare la visita.'
     },
     de: {
       error_title: 'Ein Fehler ist aufgetreten',
@@ -73,7 +73,7 @@
       sending: 'Wird gesendet …',
       remove_file: 'Entfernen',
       success_title: 'Vielen Dank!',
-      success_body: 'Ihre Terminanfrage ist eingegangen. Wir melden uns in Kürze auf Englisch bei Ihnen, um Ihren Besuch zu vereinbaren.'
+      success_body: 'Ihre Terminanfrage ist eingegangen. Wir melden uns innerhalb von 24 Stunden bei Ihnen, um Ihren Besuch zu vereinbaren.'
     },
     he: {
       error_title: 'אירעה שגיאה',
@@ -83,7 +83,7 @@
       sending: 'שולח…',
       remove_file: 'הסרת',
       success_title: 'תודה!',
-      success_body: 'בקשת התור התקבלה. נחזור אליכם באנגלית בהקדם כדי לתאם את הביקור במרפאה.'
+      success_body: 'בקשת התור התקבלה. נחזור אליכם בתוך 24 שעות כדי לתאם את הביקור במרפאה.'
     }
   };
 
