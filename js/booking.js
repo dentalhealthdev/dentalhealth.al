@@ -239,8 +239,6 @@
       }
       window.gtag('event', 'conversion', {
         send_to: 'AW-18428427408/sIm3CIOZ5e0cEJD5rdNE',
-        value: 1.0,
-        currency: 'EUR',
         transaction_id: 'booking-' + bookingId
       });
     } catch (error) {
