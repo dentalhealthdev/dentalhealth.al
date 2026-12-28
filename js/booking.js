@@ -206,7 +206,7 @@
   function getContactFailText() {
     var links =
       '<a href="tel:+355686658888">+355 68 665 8888</a> · ' +
-      '<a href="mailto:dentalhealth.dev@gmail.com">dentalhealth.dev@gmail.com</a> · ' +
+      '<a href="mailto:dentalhealth.dev@gmail.com" data-track-ads-contact="email">dentalhealth.dev@gmail.com</a> · ' +
       '<a href="https://wa.me/355686658888" target="_blank" rel="noopener">WhatsApp</a>';
     var prefix = {
       en: 'Something went wrong. Please contact us directly:',
